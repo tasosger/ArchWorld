@@ -3,7 +3,7 @@
 H1, H2, and H3 have completed the same 54-landmark study, using 18 calibration
 and 36 internal confirmation landmarks. This package supersedes the November 16
 H1/H2 milestone snapshot. It publishes Anastasios Gerasis's completed experiments,
-later CPU analyses, verified reconstruction examples, and the shared final-report
+later CPU analyses, verified reconstruction examples, and the combined final
 report. It adds no model runs and changes no model or evaluation implementation.
 
 The 29 November update integrates the latest team report supplied through Overleaf,

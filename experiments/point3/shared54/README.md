@@ -16,11 +16,14 @@ their results. It retains the user's 54 selected landmarks and **all eligible di
 photographs up to 50 per reconstruction**. On 2026-11-15 the user explicitly chose
 to keep this exact cohort when runtime inspection found scenes with fewer views.
 
-CPU regression tests cover the implementation. The independent H1 and H2 notebooks
-have passed their 50-view memory and exact reference checks on NVIDIA L4 and have
-produced calibration checkpoints. The complete three-hypothesis confirmation study
-is still in progress; no full-cohort benefit or measured parallel speedup is claimed.
-Each new runtime must pass its own reference/memory pilot. The session limit is
+CPU regression tests cover the implementation. The shared 54-landmark study is
+complete for H1, H2, and H3, with 18 calibration and 36 confirmation landmarks.
+The [completed results package](../completed_20261128/README.md) contains the
+matched-control checks, saved results, figures, and CPU reproduction commands.
+H1 and H3 reduce mean error relative to the calibrated scalar control, but none
+of the three hypotheses reduces mean error relative to unmodified VGGT. All six
+paired mean-effect confidence intervals include zero.
+Each new runtime must still pass its own reference/memory pilot. The session limit is
 eight hours, with resume support; it is not a runtime estimate or a promise that
 the study fits within an hour.
 

@@ -35,9 +35,22 @@ reference and memory checks before bulk execution.
 ## Setup
 
 ```bash
-git clone https://github.com/Cornell-VAILab/ArchWorld.git
+git clone https://github.com/swati1504/ArchWorld.git
 cd ArchWorld
 ```
+
+The completed Point 3 package is currently under review in
+[PR #7](https://github.com/swati1504/ArchWorld/pull/7). Until it is merged, check
+out that PR after cloning to access the final report, results, and CPU analyses:
+
+```bash
+git fetch origin pull/7/head:point3-completed-review
+git switch point3-completed-review
+```
+
+For analysis of saved Point 3 results, follow the
+[CPU reproduction instructions](experiments/point3/completed_20261128/README.md#reproduce-without-a-gpu).
+The model environments below are needed to run inference.
 
 One environment runs all three models.
 
